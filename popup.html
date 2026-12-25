@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>一言メモ</title>
+    <link rel="stylesheet" href="https://p.trellocdn.com/power-up.min.css" />
+    <script src="https://p.trellocdn.com/power-up.min.js"></script>
+  </head>
+  <body>
+    <form id="memo-form">
+      <label for="memo">このカードのメモ（ボードの全員に見えます）</label>
+      <input id="memo" type="text" maxlength="100" autocomplete="off" />
+      <button type="submit" class="mod-primary">保存</button>
+      <button type="button" id="remove" hidden>削除</button>
+      <p id="error" role="alert" hidden>保存できませんでした。もう一度試してください。</p>
+    </form>
+    <script src="./js/popup.js"></script>
+  </body>
+</html>

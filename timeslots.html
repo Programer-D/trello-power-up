@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>時間の区切り</title>
+    <link rel="stylesheet" href="https://p.trellocdn.com/power-up.min.css" />
+    <script src="https://p.trellocdn.com/power-up.min.js"></script>
+  </head>
+  <body>
+    <div id="content">
+      <div id="auth" hidden>
+        <p>リストにカードを追加するため、最初に Trello の許可が必要です。</p>
+        <button type="button" id="authorize" class="mod-primary">許可する</button>
+      </div>
+      <form id="slot-form" hidden>
+        <label for="from">開始</label>
+        <input id="from" type="time" value="09:00" required />
+        <label for="to">終了</label>
+        <input id="to" type="time" value="18:00" required />
+        <label for="step">間隔（分）</label>
+        <input id="step" type="number" value="30" min="5" max="720" step="1" required />
+        <p id="preview"></p>
+        <button type="submit" id="create" class="mod-primary">区切りを入れる</button>
+      </form>
+      <p id="message" role="status"></p>
+    </div>
+    <script src="./js/config.js"></script>
+    <script src="./js/timeslots.js"></script>
+  </body>
+</html>
