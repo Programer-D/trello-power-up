@@ -1,4 +1,4 @@
-# 時間区切り Power-Up
+# 時間割（Trello Power-Up）
 
 Trello のリストに、時刻の区切りカードを並べる Power-Up。ビルド不要の HTML + JavaScript。
 
@@ -19,7 +19,7 @@ Trello のリストに、時刻の区切りカードを並べる Power-Up。ビ�
 公開先は `https://programer-d.github.io/trello-power-up/`。
 
 1. https://trello.com/apps/admin を開き、右上の「New」を押す。初回は開発者向け契約への同意を求められる。
-2. 「My app will use Power-up capabilities」を選び、名前、ワークスペース、メールアドレスなどを入力する。
+2. 「My app will use Power-up capabilities」を選び、名前（時間割）、ワークスペース、メールアドレスなどを入力する。
    **Iframe Connector URL** は `https://programer-d.github.io/trello-power-up/index.html`。
 3. 「Capabilities」タブで次をオンにする。
    - `list-actions`（時間の区切り）
